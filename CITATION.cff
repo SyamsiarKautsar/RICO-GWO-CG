@@ -4,13 +4,29 @@ title: "GWO-CG: Grey Wolf Optimizer with a static conflict graph for collision-f
 authors:
   - family-names: Kautsar
     given-names: Syamsiar
+  - family-names: Aisjah
+    given-names: "Aulia Siti"
+  - family-names: Arifin
+    given-names: Syamsul
+  - family-names: "Syai'in"
+    given-names: Mat
+  - family-names: Rinanto
+    given-names: Noorman
 license: MIT
-repository-code: "https://github.com/SyamsiarKautsar/RICO-GWO-CG" 
+repository-code: "https://github.com/SyamsiarKautsar/RICO-GWO-CG"
 preferred-citation:
   type: article
   title: "Grey Wolf Optimizer with a Static Conflict Graph for Computationally Efficient Collision-Free Multi-Package Scheduling on Four-Wheeled Omnidirectional Cellular Conveyors"
   authors:
     - family-names: Kautsar
       given-names: Syamsiar
+    - family-names: Aisjah
+      given-names: "Aulia Siti"
+    - family-names: Arifin
+      given-names: Syamsul
+    - family-names: "Syai'in"
+      given-names: Mat
+    - family-names: Rinanto
+      given-names: Noorman
   journal: "Results in Control and Optimization"
   year: 2026

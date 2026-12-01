@@ -5,7 +5,7 @@ authors:
   - family-names: Kautsar
     given-names: Syamsiar
 license: MIT
-repository-code: "https://github.com/<USER>/<REPO>"  # fill in after the repository is created
+repository-code: "https://github.com/SyamsiarKautsar/RICO-GWO-CG" 
 preferred-citation:
   type: article
   title: "Grey Wolf Optimizer with a Static Conflict Graph for Computationally Efficient Collision-Free Multi-Package Scheduling on Four-Wheeled Omnidirectional Cellular Conveyors"

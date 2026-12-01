@@ -1,0 +1,45 @@
+[System]
+Name='sugenotype1_FTSC'
+Type='sugeno'
+Version=2.0
+NumInputs=1
+NumOutputs=1
+NumRules=7
+AndMethod='prod'
+OrMethod='probor'
+ImpMethod='prod'
+AggMethod='sum'
+DefuzzMethod='wtaver'
+
+[Input1]
+Name='input1'
+Range=[-1 1]
+NumMFs=7
+MF1='NL':'trimf',[-1 -1 -0.2]
+MF2='NM':'trimf',[-1 -0.2 -0.05]
+MF3='NS':'trimf',[-0.2 -0.05 0]
+MF4='Z':'trimf',[-0.05 0 0.05]
+MF5='PS':'trimf',[0 0.05 0.2]
+MF6='PM':'trimf',[0.05 0.2 1]
+MF7='PL':'trimf',[0.2 1 1]
+
+[Output1]
+Name='output1'
+Range=[-10 10]
+NumMFs=7
+MF1='NL':'constant',[-10]
+MF2='NM':'constant',[-6]
+MF3='NS':'constant',[-4]
+MF4='Z':'constant',[0]
+MF5='PS':'constant',[4]
+MF6='PM':'constant',[6]
+MF7='PL':'constant',[10]
+
+[Rules]
+1, 1 (1) : 1
+2, 2 (1) : 1
+3, 3 (1) : 1
+4, 4 (1) : 1
+5, 5 (1) : 1
+6, 6 (1) : 1
+7, 7 (1) : 1

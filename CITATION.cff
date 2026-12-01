@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the paper."
+title: "GWO-CG: Grey Wolf Optimizer with a static conflict graph for collision-free multi-package scheduling"
+authors:
+  - family-names: Kautsar
+    given-names: Syamsiar
+license: MIT
+repository-code: "https://github.com/<USER>/<REPO>"  # fill in after the repository is created
+preferred-citation:
+  type: article
+  title: "Grey Wolf Optimizer with a Static Conflict Graph for Computationally Efficient Collision-Free Multi-Package Scheduling on Four-Wheeled Omnidirectional Cellular Conveyors"
+  authors:
+    - family-names: Kautsar
+      given-names: Syamsiar
+  journal: "Results in Control and Optimization"
+  year: 2026

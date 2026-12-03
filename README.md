@@ -114,7 +114,7 @@ docs/                        notes, including what is not yet included
 
 | Table | Content | Script |
 |---|---|---|
-| 7 | Scenario definitions | `run/validasi_statistik_rev.m` (local `pilihSkenario`) |
+| 7 | Scenario definitions | `run/validasi_statistik_rev.m` (local `pilihSkenario`), see the note below |
 | 8 | Makespan per method | `run/validasi_statistik_rev.m` |
 | 9 | Computation time per method | `run/validasi_statistik_rev.m` |
 | 10 | Conflict-graph statistics | `run/validasi_statistik_rev.m` |
@@ -126,6 +126,18 @@ docs/                        notes, including what is not yet included
 | 16 | Influence of the safety factor | columns 1-6: `run/analisis_keselamatan_poin1.m` part G; columns 7-8: `run/cek_FSTC_gamma.m` |
 | 17 | Position-measurement noise | `run/modul_rev_4w_10pack_FSTC_noise.m` |
 | S5.3 | Departure-side clearance (Supplementary) | `run/analisis_keselamatan_inbound.m` + `src/verification/gapTahanInbound.m` |
+
+**Note on the scenario coordinates.** `pilihSkenario` stores the inbound and
+outbound **stations**, which lie one cell outside the grid (`x = 0`, `y = 0`,
+`x = nx+1` or `y = ny+1`). Table 7 of the paper lists the inbound and outbound
+**cells**, that is the first and the last cell of each path inside the grid.
+The two therefore differ by one cell at the entering and at the leaving end:
+station `[0 7]` is cell `(1,7)`, and station `[14 12]` on the 13x14 grid of
+Scenario I is cell `(13,12)`. The paths themselves, in `hasil.pathX` and
+`hasil.pathY`, run between the cells and not between the stations.
+
+The three safety scripts write their CSVs to a `Poin1/` subfolder of the
+scenario folder they were run on; see `results/README.md`.
 
 ## Which script produces which figure
 

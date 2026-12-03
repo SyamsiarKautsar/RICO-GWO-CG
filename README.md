@@ -310,7 +310,7 @@ run/eksperimen_A_kepadatan_konflik.m (local figLayouts)
 
 10
 QL paths and conflict graphs
-Drawn from hasil.paths and info.conflictPairs, both stored in results/*/Validation_Results_rev.mat
+Paths from hasil.pathX and hasil.pathY, naive-dispatch conflicting pairs from hasil.NcolPair, both in results/*/Validation_Results_rev.mat. The conflict-graph edge list is not archived; see docs/MISSING.md
 
 
 11, 14, 17, 20
@@ -340,7 +340,7 @@ run/eksperimen_A_kepadatan_konflik.m
 
 25
 Reference versus actual clearance
-Plotted from F_FSTC_Actual.csv of the four scenarios. run/analisis_keselamatan_poin1.m writes those CSVs and draws a per-scenario boxplot of the same quantities
+Plotted from results/scen*/Poin1/F_FSTC_Actual.csv of the four scenarios. run/analisis_keselamatan_poin1.m writes those CSVs and draws a per-scenario boxplot of the same quantities
 
 
 26

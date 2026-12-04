@@ -1,7 +1,7 @@
 function hasil = maincekTabrakanN3o(n_paket, grid_size, inbounds, outbounds, sizes, Tf, Nt)
 % MAINCEKTABRAKANN  Fungsi utama (menggantikan maincode_4/6/8_cek_tabrakan.m
 % versi hardcode): generate reference path Q-Learning untuk n paket lalu
-% menganalisa tabrakan mengikuti Algorithm I
+% menganalisa tabrakan mengikuti Algorithm 1 pada naskah
 %
 % INPUT
 %   n_paket   : jumlah paket (skalar bulat, bebas: 2,4,6,8,10,dst)

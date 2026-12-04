@@ -1,6 +1,6 @@
 %% BUAT_REPRESENTATIVE_RUN
 %  Membuat ulang angka dan gambar "representative run" Section 3.2.1-3.2.4
-%  (Fig. 10, 13, 16, 19) dari hasil simulasiFSTC_multi (holdBeforeStart = true),
+%  (Fig. 11, 14, 17, 20) dari hasil simulasiFSTC_multi (holdBeforeStart = true),
 %  menggantikan skrip FSTC lama (modul_rev_4w_*) yang membuat paket merayap
 %  sekitar 3,5 cm sebelum tstart.
 %
@@ -12,13 +12,13 @@
 %  analisis_keselamatan_poin1).
 %
 %  Output (folder figs_representative_<yyyyMMdd_HHmmss>):
-%    fig10a..d_s1_snapshot.png, fig13a..d_s2_..., fig16a..d_s3_..., fig19a..d_s4_...
+%    fig11a..d_s1_snapshot.png, fig14a..d_s2_..., fig17a..d_s3_..., fig20a..d_s4_...
 %    (tanpa judul waktu; waktu snapshot ditulis di caption naskah)
 %    representative_runs_summary.txt  (jadwal, RMSE, galat maks, kalimat siap salin)
 %
-%  Waktu snapshot = waktu di keterangan gambar naskah awal. Jika jadwal run
-%  representatif berbeda dari naskah, skrip memberi peringatan; waktu snapshot
-%  tetap dipakai, tetapi sebaiknya diperiksa ulang (lihat SNAP_AUTO).
+%  Waktu snapshot = SNAP_T di bawah; nilai inilah yang dikutip di keterangan
+%  gambar naskah revisi (Gambar 11, 14, 17, 20) dan Supplementary (Gbr. S1-S4).
+%  Jika jadwal run representatif berubah, periksa ulang (lihat SNAP_AUTO).
 
 clear; clc; close all;
 
@@ -35,14 +35,16 @@ METHOD    = 'GWO-CG';
 OUT_DIR   = ['figs_representative_' char(datetime('now','Format','yyyyMMdd_HHmmss'))];   % folder output + timestamp
 FSTC_OPTS = {};               % opsi simulasiFSTC_multi bila perlu simulasi ulang
 
-% Waktu snapshot dari keterangan gambar naskah awal [s]
-SNAP_T = { [1.450 2.960 4.170  7.180], ...   % Fig. 10, Scenario I
-           [1.130 3.680 5.740  6.570], ...   % Fig. 13, Scenario II
-           [2.130 4.520 7.350  9.845], ...   % Fig. 16, Scenario III
-           [1.840 4.270 9.080 10.770] };     % Fig. 19, Scenario IV
+% Waktu snapshot [s]. Naskah utama memakai 3 dari 4: Gbr. 11 = (b,c,d),
+% Gbr. 14 = (a,b,c), Gbr. 17 = (a,b,c), Gbr. 20 = (b,c,d). Supplementary
+% Gbr. S1-S4 memakai keempatnya.
+SNAP_T = { [1.450 2.960 4.170  7.180], ...   % Fig. 11 / S1, Scenario I
+           [1.130 3.680 5.740  6.570], ...   % Fig. 14 / S2, Scenario II
+           [2.130 4.520 7.350  9.845], ...   % Fig. 17 / S3, Scenario III
+           [1.840 4.270 9.080 10.770] };     % Fig. 20 / S4, Scenario IV
 SNAP_AUTO = false;   % true: abaikan SNAP_T, pakai 15/35/65/95% dari makespan baru
 
-FIG_NAME  = {'fig10','fig13','fig16','fig19'};
+FIG_NAME  = {'fig11','fig14','fig17','fig20'};
 SCEN_NAME = {'I','II','III','IV'};
 GRID      = {[13 14], [13 14], [14 15], [15 16]};   % [kolom baris], Table 7
 

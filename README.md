@@ -133,6 +133,7 @@ docs/                        notes, including what is not yet included
 | S3.1 | Position-measurement noise, Tv = 0.03 s (Supplementary) | `run/modul_rev_4w_10pack_FSTC_noise.m` |
 | S5.1, S5.2 | Sampling-lemma check and sampled versus exact continuous-time check (Supplementary) | `run/analisis_keselamatan_poin1.m` |
 | S5.3 | Departure-side clearance (Supplementary) | `run/analisis_keselamatan_inbound.m` + `src/verification/gapTahanInbound.m` |
+| S6.1 | GWO population and iteration budget test (Supplementary Note S6) | `run/OFAT_Budget_Study_GWO_PSO_Standard_Vo2.m` |
 
 **Note on the scenario coordinates.** `pilihSkenario` stores the inbound and
 outbound **stations**, which lie one cell outside the grid (`x = 0`, `y = 0`,
@@ -161,6 +162,7 @@ scenario folder they were run on; see `results/README.md`.
 | 26 | Clearance versus safety factor | `run/cek_FSTC_gamma.m` |
 | 27 | Noise robustness | Plotted from the CSVs written by `run/modul_rev_4w_10pack_FSTC_noise.m` |
 | S1-S4 | Delivery snapshots of the representative runs (Supplementary) | `figures/buat_representative_run_v3.m` |
+| S6.1-S6.4 | Heatmaps of the budget test (Supplementary Note S6) | `run/OFAT_Budget_Study_GWO_PSO_Standard_Vo2.m` |
 
 Figures 1, 2 and 4 to 9 are schematics and single-package results that do not
 come from this code set.
@@ -208,7 +210,7 @@ The six ranked methods all use **V4o3**, in which the footprint and safety-margi
 dimensions are computed once per run. GWO-CG therefore differs from standard GWO
 only in the list of package pairs checked inside the objective.
 
-**V4o2** is kept for two specific purposes and must not be replaced by V4o3.
+**V4o2** is kept for three specific purposes and must not be replaced by V4o3.
 
 - `src/controls/gwo_scheduling_avoidanceV4o2.m` is the third control variant of
   Section 2.8, the implementation that recomputes the footprint dimensions in
@@ -216,9 +218,17 @@ only in the list of package pairs checked inside the objective.
   reports that this costs 1.4 to 2.0 per cent.
 - `src/controls/gwo_conflictgraph_scheduling_avoidanceV4o2.m` produced the
   scheduler columns of Table 16.
+- `src/controls/gwo_scheduling_avoidanceV4o2.m` and
+  `src/controls/pso_scheduling_avoidanceV4o2.m` are the optimizers of the
+  population and iteration budget test of Supplementary Note S6, which was
+  carried out before the move to V4o3.
 
 V4o2 and V4o3 return bit-identical schedules for the same seed. They differ only
 in per-evaluation overhead and in timing instrumentation.
+
+Every makespan and feasibility figure of Table S6.1 therefore reproduces under
+V4o3 as well. Only its computation-time column is specific to V4o2 and to the
+timing setup of that earlier session.
 
 ## Reproducibility
 

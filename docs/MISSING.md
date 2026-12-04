@@ -1,9 +1,9 @@
-# Not yet included
+# Not included here
 
-Everything Reviewer 1 asked for in Comment 7 is present: configurations, path
-data, random seeds, code, and run-level results for Scenarios I to IV, the
-conflict-density experiment, the PSO conflict-graph experiment, the
-position-measurement noise test and the safety analyses in `results/*/Poin1/`.
+The repository holds the configurations, path data, random seeds, code and
+run-level results for Scenarios I to IV, the conflict-density experiment, the
+PSO conflict-graph experiment, the position-measurement noise test and the
+safety analyses in `results/*/Poin1/`. Only the items listed below are absent.
 
 ## Optional plotting scripts
 

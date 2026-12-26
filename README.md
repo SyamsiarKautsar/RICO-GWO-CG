@@ -134,6 +134,7 @@ docs/                        notes, including what is not yet included
 | S5.1, S5.2 | Sampling-lemma check and sampled versus exact continuous-time check (Supplementary) | `run/analisis_keselamatan_poin1.m` |
 | S5.3 | Departure-side clearance (Supplementary) | `run/analisis_keselamatan_inbound.m` + `src/verification/gapTahanInbound.m` |
 | S6.1 | GWO population and iteration budget test (Supplementary Note S6) | `run/OFAT_Budget_Study_GWO_PSO_Standard_Vo2.m` |
+| S7.2 | Co-presence shorter than dt, and exact continuous-time check of layouts A1-A4 (Supplementary Note S7) | `run/cek_kontinu_expA.m` |
 
 **Note on the scenario coordinates.** `pilihSkenario` stores the inbound and
 outbound **stations**, which lie one cell outside the grid (`x = 0`, `y = 0`,
